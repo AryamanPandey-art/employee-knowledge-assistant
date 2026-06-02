@@ -311,3 +311,18 @@ This project is provided as-is for educational and demonstration purposes.
 ## Contact
 
 For questions or issues, please refer to the project documentation or create an issue in the repository.
+
+## Screenshots
+
+### Home Screen
+
+![Home](screenshots/home.png)
+
+### HR Query Example
+
+![HR Query](screenshots/hr-query.png)
+
+### Cricket Query Example
+
+![Cricket Query](screenshots/cricket-query.png)
+
